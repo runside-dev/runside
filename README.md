@@ -1,37 +1,33 @@
 # Runside
 
-**Keep an eye on your computers from anywhere—no terminal, no SSH.**
+**Keep an eye on your computers from anywhere. No terminal, no SSH.**
 
-Runside gives you live machine health, local dev servers, container visibility, and Ed25519-signed Safe Actions across macOS, Linux, and Windows—with zero-account direct pairing over LAN/VPN and an optional end-to-end encrypted Cloud Relay.
+Runside is a fast, privacy-first companion for seeing your dev servers, ports, system load, containers, databases, and simulators across macOS, Linux, and Windows—from desktop, web, or mobile.
 
-## Quick Links
+## What It Does
+
+- **Dev servers & ports at a glance:** See what is running on every port mapped to its framework, working directory, memory usage, and live logs.
+- **Disk, containers & simulators:** Inspect CPU, memory, disk usage, Docker containers, databases, and iOS/Android simulators from one native view.
+- **Local-first, zero-account pairing:** Connect directly over LAN or VPN without creating an account, or opt into the end-to-end encrypted Cloud Relay when away from your desk.
+- **Safe Actions:** Restart stuck dev servers, clear caches, or trigger allowlisted commands with explicit confirmation—never a raw remote shell.
+
+## Get Started
 
 - **Website:** [runside.dev](https://runside.dev)
 - **Documentation:** [runside.dev/docs/](https://runside.dev/docs/)
 - **Cloud Web App:** [app.runside.dev](https://app.runside.dev)
-- **Homebrew Tap:** [runside-dev/homebrew-tap](https://github.com/runside-dev/homebrew-tap)
-- **Agent Skills:** [runside-dev/skills](https://github.com/runside-dev/skills)
 - **X:** [@runsidedev](https://x.com/runsidedev)
 
-## Install
+## Repositories
 
-### Homebrew (macOS & Linux)
+- [`runside-dev/homebrew-tap`](https://github.com/runside-dev/homebrew-tap) — Official Homebrew Cask and Formula tap for Runside
+- [`runside-dev/skills`](https://github.com/runside-dev/skills) — Official Runside Agent Skill for installing, pairing, and troubleshooting
 
-```bash
-brew tap runside-dev/tap
-brew install --cask runside   # macOS Desktop App
-brew install runside          # macOS & Linux Companion CLI / Daemon
-```
+## Feedback & Security
 
-### Desktop Releases
-
-Download installers for macOS, Windows, and Linux from [GitHub Releases](https://github.com/runside-dev/runside/releases).
-
-## Feedback & Issues
-
-- **Bug reports & feature requests:** Open an issue in this repository.
-- **Security reports:** Email **security@runside.dev** (do not open a public issue).
+- **Bug reports & feature requests:** Open an issue in [Issues](https://github.com/runside-dev/runside/issues) or join [Discussions](https://github.com/runside-dev/runside/discussions).
+- **Security disclosures:** See [SECURITY.md](https://github.com/runside-dev/.github/blob/main/SECURITY.md) or email [security@runside.dev](mailto:security@runside.dev).
 
 ---
 
-*Releases and public repository contents are synced automatically by Runside's automated Release App.*
+*Built by [Omsome](https://omsome.com). Public repositories in `runside-dev` are synced and released automatically by the Runside Release App.*
