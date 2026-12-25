@@ -11,6 +11,7 @@ Runside gives you live machine health, local dev servers, container visibility, 
 - **Cloud Web App:** [app.runside.dev](https://app.runside.dev)
 - **Homebrew Tap:** [runside-dev/homebrew-tap](https://github.com/runside-dev/homebrew-tap)
 - **Agent Skills:** [runside-dev/skills](https://github.com/runside-dev/skills)
+- **X:** [@runsidedev](https://x.com/runsidedev)
 
 ## Install
 
